@@ -1,0 +1,30 @@
+# Core dependencies
+numpy>=1.19.5
+pandas>=1.1.5
+matplotlib>=3.3.4
+seaborn>=0.11.1
+scikit-learn>=0.24.1
+opencv-python>=4.5.1
+tqdm>=4.59.0
+
+# Deep learning
+tensorflow>=2.4.1
+keras>=2.4.3
+efficientnet>=1.1.1
+
+# Image processing
+pillow>=8.1.0
+albumentations>=0.5.2
+
+# Web interface
+flask>=2.0.0
+requests>=2.25.1
+
+# Raspberry Pi specific (for hardware component)
+picamera>=1.13
+pigpio>=1.78
+RPi.GPIO>=0.7.0
+
+# Jupyter notebooks
+jupyter>=1.0.0
+ipykernel>=5.5.0
